@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Heart Disease Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>💓 Heart Disease Predictor</h1>
+
+        <form id="form" class="card">
+            <div class="grid">
+
+                <input type="number" id="Age" placeholder="Age" required>
+
+                <select id="Sex" required>
+                    <option value="">Sex</option>
+                    <option value="M">Male</option>
+                    <option value="F">Female</option>
+                </select>
+
+                <select id="ChestPainType" required>
+                    <option value="">Chest Pain Type</option>
+                    <option value="ATA">ATA</option>
+                    <option value="NAP">NAP</option>
+                    <option value="TA">TA</option>
+                </select>
+
+                <input type="number" id="RestingBP" placeholder="Resting BP" required>
+
+                <input type="number" id="Cholesterol" placeholder="Cholesterol" required>
+
+                <select id="FastingBS" required>
+                    <option value="">Fasting BS</option>
+                    <option value="0">Normal</option>
+                    <option value="1">High</option>
+                </select>
+
+                <select id="RestingECG" required>
+                    <option value="">ECG</option>
+                    <option value="Normal">Normal</option>
+                    <option value="ST">ST</option>
+                </select>
+
+                <input type="number" id="MaxHR" placeholder="Max HR" required>
+
+                <select id="ExerciseAngina" required>
+                    <option value="">Exercise Angina</option>
+                    <option value="Y">Yes</option>
+                    <option value="N">No</option>
+                </select>
+
+                <input type="number" step="any" id="Oldpeak" placeholder="Oldpeak" required>
+
+                <select id="ST_Slope" required>
+                    <option value="">ST Slope</option>
+                    <option value="Up">Up</option>
+                    <option value="Flat">Flat</option>
+                </select>
+
+            </div>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <!-- ✅ ONLY THIS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
